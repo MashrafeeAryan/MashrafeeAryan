@@ -23,22 +23,12 @@ location   : Mississippi, USA
 - Research: AI memory - memory retrieval in AI systems.
 - Wrapped up [Pulse2BP](https://github.com/Break-Through-Tech/Microsoft-1A-educational-blood-pressure-estimation) with Microsoft × Break Through Tech.
 
-## Tools I work with
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-3949AB?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-527C09?style=flat-square&logo=nvidia&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-806400?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1475BA?style=flat-square&logo=docker&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-C74428?style=flat-square&logo=pytorch&logoColor=white)
-![Git](https://img.shields.io/badge/Git-C94B32?style=flat-square&logo=git&logoColor=white)
-
 ## Things I have built
 
 | Project | The idea behind it |
 |---|---|
 | [ChexsaAI](https://github.com/MashrafeeAryan/ChexsaAI) | Make AI agents cheaper and accessible to more people, even those without powerful computers. |
+| [Pulse2BP](https://github.com/Break-Through-Tech/Microsoft-1A-educational-blood-pressure-estimation) | Explore cuffless blood pressure estimation from physiological signals with Microsoft × Break Through Tech. |
 | [CUDA Neural Network Engine](https://github.com/MashrafeeAryan/CUDA-Neural-Network-Engine) | Understand what happens underneath machine learning frameworks by building one from scratch. |
 | [RunOnGPU](https://github.com/MashrafeeAryan/RunOnGPU) | Make it easier for developers to run their projects on cloud GPUs. |
 | [LockIn](https://github.com/MashrafeeAryan/LockIn) | Make focusing on the things that matter a little easier. |
@@ -60,10 +50,21 @@ The idea is always to make things a little better. To leave this world a little 
 
 [Why I do what I do ↗](https://mashrafeearyan.github.io/why/)
 
+## Tools I work with
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-3949AB?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-527C09?style=flat-square&logo=nvidia&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-806400?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1475BA?style=flat-square&logo=docker&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-C74428?style=flat-square&logo=pytorch&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C94B32?style=flat-square&logo=git&logoColor=white)
+
 ---
 
 <p align="center">
-<a href="https://mashrafeearyan.github.io/"><img alt="Personal website" src="https://img.shields.io/badge/Personal%20website-34465A?style=flat-square&logo=githubpages&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/mashrafeearyan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logoColor=white"></a>
-<a href="mailto:mashrafeearyan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-C83A32?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="https://mashrafeearyan.github.io/">mashrafeearyan.github.io</a> ·
+<a href="https://www.linkedin.com/in/mashrafeearyan/">linkedin.com/in/mashrafeearyan</a> ·
+<a href="mailto:mashrafeearyan@gmail.com">mashrafeearyan@gmail.com</a>
 </p>

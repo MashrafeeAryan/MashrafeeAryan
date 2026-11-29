@@ -20,7 +20,7 @@ location   : Mississippi, USA
 - GPU computing and libraries through [NVIDIA MatX](https://github.com/NVIDIA/MatX).
 - Data processing and optimization in [Apache Parquet](https://github.com/apache/arrow).
 - [ChexsaAI](https://github.com/MashrafeeAryan/ChexsaAI): Token-efficient AI agents that know you better than yourself.
-- Research: AI memory - memory retrieval in AI systems.
+- [Research: AI memory - memory retrieval in AI systems](https://mashrafeearyan.github.io/publications/).
 - Wrapped up [Pulse2BP](https://github.com/Break-Through-Tech/Microsoft-1A-educational-blood-pressure-estimation) with Microsoft × Break Through Tech.
 
 ## Things I have built

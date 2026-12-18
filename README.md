@@ -32,7 +32,6 @@ location   : Mississippi, USA
 | [CUDA Neural Network Engine](https://github.com/MashrafeeAryan/CUDA-Neural-Network-Engine) | Understand what happens underneath machine learning frameworks by building one from scratch. |
 | [RunOnGPU](https://github.com/MashrafeeAryan/RunOnGPU) | Make it easier for developers to run their projects on cloud GPUs. |
 | [LockIn](https://github.com/MashrafeeAryan/LockIn) | Make focusing on the things that matter a little easier. |
-| [Wabb](https://github.com/MashrafeeAryan/Wabb) | Build better habits, one day at a time. |
 
 ## Beyond GitHub
 
